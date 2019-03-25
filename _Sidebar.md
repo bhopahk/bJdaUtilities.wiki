@@ -7,7 +7,7 @@
  * **Command Handler**
    * Configuration
    * Help Command
-   **Command Annotation**
+ * **Command Annotation**
    * Execute
    * Usage
    * Custom Parameters
