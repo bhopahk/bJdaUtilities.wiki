@@ -37,4 +37,6 @@ EditableMessage sentEmbed = messenger.sendEmbed(channel, new EmbedBuilder().setT
 to do
 
 # Deletion Callbacks
-to do
+
+
+> Due to a limitation with JDA, you cannot execute and `RestAction` inside a callback. A workaround might be added in the future.
