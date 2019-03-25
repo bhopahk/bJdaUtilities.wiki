@@ -1,3 +1,3 @@
 # Contents
 
- * [Home](https://github.com/bhopahk/bJdaUtilities/wiki)
+ * **[Home](https://github.com/bhopahk/bJdaUtilities/wiki)**
