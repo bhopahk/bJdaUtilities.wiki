@@ -4,17 +4,25 @@
 
 ## Command System
  * **Introduction**
- * 
+ * **Command Handler**
+   * Configuration
+   * Help Command
+   **Command Annotation**
+   * Execute
+   * Usage
+   * Custom Parameters
+ * **Command Results
+ * **Examples**
 
 ## Messenger
- * **EditableMessage**
+ * **Editable Messages**
  * **Messenger**
- * * Simple Messaging
- * * Automatic Deletion
- * * Deletion Callbacks
+   * Simple Messaging
+   * Automatic Deletion
+   * Deletion Callbacks
  * **Examples**
- * * _messaging examples_
 
 ## Reaction Menu
  * **Introduction**
- * 
+ * **Menu Builder**
+ * **Examples**
