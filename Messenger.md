@@ -34,7 +34,7 @@ EditableMessage sentEmbed = messenger.sendEmbed(channel, new EmbedBuilder().setT
 ```
 
 # Automatic Deletion
-to do
+One step above basic
 
 # Deletion Callbacks
 
