@@ -13,6 +13,7 @@
    * [Usage](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Annotation#usage)
    * [Custom Parameters](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Annotation#custom-parameters)
  * **[Command Results](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Results)**
+   * [Custom Results](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Results#custom-results)
  * **[Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Examples)**
 
 ### Messenger
