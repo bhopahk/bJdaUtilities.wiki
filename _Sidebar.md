@@ -11,7 +11,7 @@
    * Execute
    * Usage
    * Custom Parameters
- * **Command Results
+ * **Command Results**
  * **Examples**
 
 ## Messenger
