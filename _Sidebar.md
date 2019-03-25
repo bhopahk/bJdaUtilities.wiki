@@ -3,7 +3,7 @@
  * **[Home](https://github.com/bhopahk/bJdaUtilities/wiki)**
  * **[Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Assorted-Examples)**
 
-## Command System
+### Command System
  * **[Introduction](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Introduction)**
  * **[Command Handler](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler)**
    * [Configuration](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler#configuration)
@@ -15,7 +15,7 @@
  * **[Command Results](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Results)**
  * **[Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Examples)**
 
-## Messenger
+### Messenger
  * **[Editable Messages](https://github.com/bhopahk/bJdaUtilities/wiki/Editable-Messages)**
  * **[Messenger](https://github.com/bhopahk/bJdaUtilities/wiki/Messenger)**
    * [Simple Messaging](https://github.com/bhopahk/bJdaUtilities/wiki/Messenger#simple-messaging)
@@ -23,7 +23,7 @@
    * [Deletion Callbacks](https://github.com/bhopahk/bJdaUtilities/wiki/Messenger#deletion-callbacks)
  * **[Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Messenger-Examples)**
 
-## Reaction Menu
+### Reaction Menu
  * **[Introduction](https://github.com/bhopahk/bJdaUtilities/wiki/Menu-Introduction)**
  * **[Menu Builder](https://github.com/bhopahk/bJdaUtilities/wiki/Menu-Builder)**
  * **[Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Menu-Examples)**
