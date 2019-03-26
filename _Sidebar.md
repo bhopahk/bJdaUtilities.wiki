@@ -4,7 +4,6 @@
  * **[Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Assorted-Examples)**
 
 ### Command System
- * **[Introduction](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Introduction)**
  * **[Command Handler](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler)**
    * [Configuration](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler#configuration)
    * [Help Command](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler#help-command)
