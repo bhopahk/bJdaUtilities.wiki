@@ -22,7 +22,7 @@ import me.bhop.bjdautilities.command.result.CommandResult;
 public class CustomResult implements CommandResult { }
 ``` 
 
-> When creating custom command results, you can include fields and methods inside them for extra information and/or processing. This is shown in the [Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Examples).
+> When creating custom command results, you can include fields and methods inside them for extra information and/or processing. This is shown in the [examples](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Examples).
 
 Now that you have created a custom result, you need to add a handler for it. This is done in your `CommandHandler.Builder`:
 
