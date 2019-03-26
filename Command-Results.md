@@ -12,3 +12,35 @@ CommandResult.invalidArguments(); // will create an instance of the default Comm
 ```
 
 # Custom Results
+Custom command results can be useful in many circumstances where you want to return a similar success or error between multiple commands without rewriting the code many times.
+
+To create a custom `CommandResult`, simply create a class which implements `CommandResult`:
+
+```java
+import me.bhop.bjdautilities.command.result.CommandResult;
+
+public class CustomResult implements CommandResult { }
+``` 
+
+> When creating custom command results, you can include fields and methods inside them for extra information and/or processing. This is shown in the [Examples](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Examples).
+
+Now that you have created a custom result, you need to add a handler for it. This is done in your `CommandHandler.Builder`:
+
+> The handle is a [`TriConsumer<CommandResult, LoadedCommand, Message>`](https://jd.bhop.me/bjdautilities/me/bhop/bjdautilities/util/TriConsumer.html)
+
+```java
+CommandHandler handler = new CommandHandler.Builder().addResultHandler(CustomResult.class, (result, command, message) -> {
+    // Handle the result here!
+}).Build();
+```
+
+Finally, you must return your new result from a command:
+```java
+@Command("helloworld")
+public class HelloWorldCommand {
+    @Execute
+    public CommandResult onCommand(Member member, TextChannel channel, Message message, String label, List<String> args) {
+        return new CustomResult();
+    }
+}
+```
