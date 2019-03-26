@@ -31,11 +31,19 @@ Now that you have created a custom result, you need to add a handler for it. Thi
 ```java
 CommandHandler handler = new CommandHandler.Builder().addResultHandler(CustomResult.class, (result, command, message) -> {
     // Handle the result here!
-}).Build();
+}).build();
 ```
 
 Finally, you must return your new result from a command:
 ```java
+import me.bhop.bjdautilities.command.annotation.Command;
+import me.bhop.bjdautilities.command.annotation.Execute;
+import me.bhop.bjdautilities.command.result.CommandResult;
+import net.dv8tion.jda.core.entities.Member;
+import net.dv8tion.jda.core.entities.Message;
+import net.dv8tion.jda.core.entities.TextChannel;
+import java.util.List;
+
 @Command("helloworld")
 public class HelloWorldCommand {
     @Execute
