@@ -9,6 +9,9 @@ CommandHandler handler = new CommandHandler(jda);
 
 > The default settings for the `CommandHandler` have the prefix set as `!`.
 
+# Registering Commands
+to do
+
 # Configuration
 In most use cases, the default `CommandHandler` settings will not be sufficient, so the [`CommandHandler.Builder`](https://jd.bhop.me/bjdautilities/me/bhop/bjdautilities/command/CommandHandler.Builder.html) class exists. The settings are outlined below:
 
