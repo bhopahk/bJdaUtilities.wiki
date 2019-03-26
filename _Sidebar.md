@@ -5,6 +5,7 @@
 
 ### Command System
  * **[Command Handler](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler)**
+   * [Registering Commands](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler#registering-commands)
    * [Configuration](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler#configuration)
    * [Help Command](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Handler#help-command)
  * **[Command Annotation](https://github.com/bhopahk/bJdaUtilities/wiki/Command-Annotation)**
