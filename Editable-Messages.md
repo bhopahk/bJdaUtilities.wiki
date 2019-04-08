@@ -1,14 +1,14 @@
 The [`EditableMessage`](https://jd.bhop.me/bjdautilities/me/bhop/bjdautilities/EditableMessage.html) class is a wrapper around the `Message` class which provides simpler methods to update messages, set repeating updates, and more.
 
-> If you are ever in need of the underlying `Message`, you can fetch it with [`EditableMessage#getMessage`](https://jd.bhop.me/bjdautilities/me/bhop/bjdautilities/EditableMessage.html#getMessage--).
+> `EditableMessage` is a subclass of `Message`, meaning it has all of the methods which a `Message` has and can be used in place of one.
 
-To create a message, simply pass the `Message` in question into the constructor as shown:
+To create an editable message, simply pass the `Message` in question `EditableMessage#wrap` as shown:
 ```java
 import me.bhop.bjdautilities.EditableMessage;
 import net.dv8tion.jda.core.entities.Message;
 
 Message message; // A pre-sent message.
-EditableMessage editableMessage = new EditableMessage(message);
+EditableMessage editableMessage = EditableMessage.wrap(message);
 ```
 
 Once you have an EditableMessage instance, there is a variety of actions you may run on it.
